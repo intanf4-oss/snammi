@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petualangan Menulis Narasi</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/\_sdk/element\_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800\&amp;display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Nunito', sans-serif; }
+    .page { display: none; }
+    .page.active { display: block; }
+    .mind-map-line {
+  stroke: #0ea5e9;
+  stroke-width: 4;
+}
+    .bounce-in {
+      animation: bounceIn 0.5s ease-out;
+    }
+    @keyframes bounceIn {
+      0% { transform: scale(0.3); opacity: 0; }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .fade-in {
+      animation: fadeIn 0.4s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .wiggle {
+      animation: wiggle 0.5s ease-in-out;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+    textarea:focus, input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.5);
+    }
+    .helper-word {
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .helper-word:hover {
+      transform: scale(1.1);
+    }
+
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/\_sdk/data\_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-gradient-to-br from-sky-100 via-emerald-50 to-orange-50 overflow-auto">
+</style>
+  <style>body { box-sizing: border-box; }</style>
+  <div id="app-wrapper" class="w-full min-h-full"><!-- Header -->
+   <header class="bg-gradient-to-r from-sky-400 to-emerald-400 text-white py-4 px-6 shadow-lg">
+    <div class="max-w-4xl mx-auto flex items-center justify-between">
+     <div class="flex items-center gap-3">
+      <div class="text-4xl">
+       📚
+      </div>
+      <div>
+       <h1 id="main-title" class="text-2xl md:text-3xl font-extrabold drop-shadow-md">Petualangan Menulis Narasi</h1>
+       <p class="text-sm opacity-90">Kelas 4 SD - Bahasa Indonesia</p>
+      </div>
+     </div><button onclick="goToPage(0)" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-full text-sm font-semibold transition-all flex items-center gap-2"> 🏠 Beranda </button>
+    </div>
+   </header><!-- Progress Bar -->
+   <div class="bg-white/50 py-3 px-6 border-b border-sky-200">
+    <div class="max-w-4xl mx-auto">
+     <div class="flex items-center justify-between mb-2"><span class="text-sm font-semibold text-sky-700">Progres Belajar</span> <span id="progress-text" class="text-sm font-bold text-emerald-600">Halaman 1 dari 7</span>
+     </div>
+     <div class="h-3 bg-sky-100 rounded-full overflow-hidden">
+      <div id="progress-bar" class="h-full bg-gradient-to-r from-sky-400 to-emerald-400 rounded-full transition-all duration-500" style="width: 14.28%"></div>
+     </div>
+    </div>
+   </div><!-- Main Content -->
+   <main class="max-w-4xl mx-auto px-4 py-6"><!-- Page 1: Analisis Mind Mapping -->
+    <div id="page-1" class="page active fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-sky-200"><!-- Story Section -->
+      <div class="mb-8">
+       <div class="flex items-center gap-3 mb-4"><span class="text-4xl wiggle">📖</span>
+        <h2 id="story-title-display" class="text-xl md:text-2xl font-bold text-sky-700">Budi Belajar Berani</h2>
+       </div>
+       <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-5 border-2 border-orange-200 text-gray-700 leading-relaxed text-base md:text-lg">
+        <p class="mb-4">Pada sore hari, Budi sedang bermain sepeda di halaman rumahnya. Ia sangat senang karena baru saja bisa mengendarai sepeda tanpa bantuan. Ibu Budi mengingatkannya agar berhati-hati saat bermain. Budi pun mengangguk dan terus berlatih dengan penuh semangat.</p>
+        <p class="mb-4">Saat sedang asyik bersepeda, Budi tidak melihat ada batu kecil di depannya. Tiba-tiba sepedanya oleng dan ia terjatuh. Lutut Budi terasa sakit dan sedikit terluka. Ia mulai menangis karena kaget dan kesakitan.</p>
+<p class="mb-4">Ibu segera menghampiri Budi dan menenangkannya. Luka di lutut Budi dibersihkan dan diobati. Setelah itu, Ibu memberi semangat agar Budi tidak takut mencoba lagi. Dengan hati-hati, Budi kembali bersepeda dan kali ini ia lebih memperhatikan jalan di depannya.</p>
+       </div>
+      </div><!-- Instructions -->
+      <div class="bg-sky-50 rounded-2xl p-4 mb-8 border-2 border-sky-200">
+       <div class="flex items-start gap-3"><span class="text-3xl">💡</span>
+        <p class="text-sky-800 font-semibold text-lg">Bacalah cerita dengan teliti. Analisis struktur cerita menggunakan mind mapping berdasarkan pertanyaan pemandu berikut.</p>
+       </div>
+      </div><!-- Mind Mapping Section -->
+      <div class="space-y-6"><!-- Orientasi -->
+       <div class="bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl p-5 border-3 border-emerald-300 bounce-in">
+        <div class="flex items-center gap-3 mb-4">
+         <div class="w-12 h-12 bg-emerald-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+          1
+         </div>
+         <h3 class="text-xl font-bold text-emerald-700">🌅 ORIENTASI (Awal Cerita)</h3>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4">
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-emerald-600 font-semibold mb-2 text-sm">👤 Siapa tokohnya?</label> <input type="text" id="orientasi-tokoh" class="w-full p-3 border-2 border-emerald-200 rounded-xl text-base" placeholder="Ketik jawabanmu...">
+         </div>
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-emerald-600 font-semibold mb-2 text-sm">📍 Di mana tempatnya?</label> <input type="text" id="orientasi-tempat" class="w-full p-3 border-2 border-emerald-200 rounded-xl text-base" placeholder="Ketik jawabanmu...">
+         </div>
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-emerald-600 font-semibold mb-2 text-sm">🕐 Kapan terjadinya?</label> <input type="text" id="orientasi-waktu" class="w-full p-3 border-2 border-emerald-200 rounded-xl text-base" placeholder="Ketik jawabanmu...">
+         </div>
+        </div>
+       </div><!-- Komplikasi -->
+       <div class="bg-gradient-to-r from-orange-50 to-amber-50 rounded-2xl p-5 border-3 border-orange-300 bounce-in" style="animation-delay: 0.2s">
+        <div class="flex items-center gap-3 mb-4">
+         <div class="w-12 h-12 bg-orange-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+          2
+         </div>
+         <h3 class="text-xl font-bold text-orange-700">⚡ KOMPLIKASI (Masalah)</h3>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4">
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-orange-600 font-semibold mb-2 text-sm">❓ Apa masalah yang terjadi?</label> <textarea id="komplikasi-masalah" class="w-full p-3 border-2 border-orange-200 rounded-xl text-base resize-none" rows="2" placeholder="Ketik jawabanmu..."></textarea>
+         </div>
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-orange-600 font-semibold mb-2 text-sm">👥 Siapa yang terlibat?</label> <input type="text" id="komplikasi-terlibat" class="w-full p-3 border-2 border-orange-200 rounded-xl text-base" placeholder="Ketik jawabanmu...">
+         </div>
+        </div>
+       </div><!-- Resolusi -->
+       <div class="bg-gradient-to-r from-sky-50 to-blue-50 rounded-2xl p-5 border-3 border-sky-300 bounce-in" style="animation-delay: 0.4s">
+        <div class="flex items-center gap-3 mb-4">
+         <div class="w-12 h-12 bg-sky-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+          3
+         </div>
+         <h3 class="text-xl font-bold text-sky-700">✨ RESOLUSI (Penyelesaian)</h3>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4">
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-sky-600 font-semibold mb-2 text-sm">🔧 Bagaimana masalah diselesaikan?</label> <textarea id="resolusi-solusi" class="w-full p-3 border-2 border-sky-200 rounded-xl text-base resize-none" rows="2" placeholder="Ketik jawabanmu..."></textarea>
+         </div>
+         <div class="bg-white rounded-xl p-4 shadow-md"><label class="block text-sky-600 font-semibold mb-2 text-sm">🤝 Siapa yang membantu?</label> <input type="text" id="resolusi-pembantu" class="w-full p-3 border-2 border-sky-200 rounded-xl text-base" placeholder="Ketik jawabanmu...">
+         </div>
+        </div>
+       </div>
+      </div><!-- Mind Map Visualization -->
+      <div id="mind-map-visual" class="mt-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 border-2 border-purple-200 hidden">
+  <h3 class="text-xl font-bold text-purple-700 mb-6 text-center">🗺️ Mind Map Ceritamu</h3>
+
+  <div class="flex flex-col items-center">
+
+    <!-- PUSAT -->
+    <div class="bg-purple-500 text-white px-6 py-3 rounded-full font-bold shadow-lg mb-6">
+      📖 CERITA
+    </div>
+
+    <!-- GARIS -->
+    <div class="w-1 h-10 bg-sky-400"></div>
+    <div class="w-full max-w-2xl h-1 bg-sky-400"></div>
+
+    <div class="flex justify-between w-full max-w-2xl">
+      <div class="w-1 h-10 bg-sky-400"></div>
+      <div class="w-1 h-10 bg-sky-400"></div>
+      <div class="w-1 h-10 bg-sky-400"></div>
+    </div>
+
+    <!-- BOX -->
+    <div class="flex justify-between w-full max-w-2xl mt-2">
+
+      <div class="w-40 text-center">
+        <div class="bg-emerald-100 rounded-2xl p-4 border-2 border-emerald-300 shadow-lg">
+          <div class="font-bold text-emerald-700 mb-2">🌅 Orientasi</div>
+          <div id="map-orientasi"></div>
+        </div>
+      </div>
+
+      <div class="w-40 text-center">
+        <div class="bg-orange-100 rounded-2xl p-4 border-2 border-orange-300 shadow-lg">
+          <div class="font-bold text-orange-700 mb-2">⚡ Komplikasi</div>
+          <div id="map-komplikasi"></div>
+        </div>
+      </div>
+
+      <div class="w-40 text-center">
+        <div class="bg-sky-100 rounded-2xl p-4 border-2 border-sky-300 shadow-lg">
+          <div class="font-bold text-sky-700 mb-2">✨ Resolusi</div>
+          <div id="map-resolusi"></div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+   </div><!-- Navigation -->
+      <div class="flex justify-between mt-8">
+       <div></div><button onclick="showMindMap(); goToPage(2)" class="bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-500 hover:to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ke Tahap Menulis ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 2: Membuat Kalimat Inti -->
+    <div id="page-2" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-emerald-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-emerald-400 to-teal-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        1
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-emerald-700">✏️ Tahap 1: Membuat Kalimat Inti</h2>
+        <p class="text-emerald-600">Pola kalimat: S-P-O-K (Subjek-Predikat-Objek-Keterangan)</p>
+       </div>
+      </div>
+      <div class="bg-emerald-50 rounded-2xl p-4 mb-6 border-2 border-emerald-200">
+       <div class="flex items-start gap-3"><span class="text-3xl">💡</span>
+        <p class="text-emerald-800 font-semibold">Gunakan hasil mind mapping untuk membuat kalimat lengkap (S-P-O-K). Satu kalimat untuk setiap bagian cerita!</p>
+       </div>
+      </div><!-- Mind Map Preview from Page 1 --> <!-- Mind Map Preview from Page 1 - Box Layout -->
+      <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 border-2 border-purple-200 mb-8">
+       <h3 class="text-lg font-bold text-purple-700 mb-6">📦 Analisis Ceritamu:</h3>
+       <div class="space-y-4"><!-- Orientasi Box -->
+        <div class="bg-gradient-to-r from-emerald-100 to-teal-100 rounded-2xl p-5 border-3 border-emerald-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🌅</span>
+          <h4 class="font-bold text-emerald-800 text-lg">Orientasi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3 space-y-2">
+          <p class="text-sm text-emerald-700"><strong>Tokoh:</strong> <span id="preview-orientasi-tokoh">-</span></p>
+          <p class="text-sm text-emerald-700"><strong>Tempat:</strong> <span id="preview-orientasi-tempat">-</span></p>
+          <p class="text-sm text-emerald-700"><strong>Waktu:</strong> <span id="preview-orientasi-waktu">-</span></p>
+         </div>
+        </div><!-- Komplikasi Box -->
+        <div class="bg-gradient-to-r from-orange-100 to-amber-100 rounded-2xl p-5 border-3 border-orange-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">⚡</span>
+          <h4 class="font-bold text-orange-800 text-lg">Komplikasi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3 space-y-2">
+          <p class="text-sm text-orange-700"><strong>Masalah:</strong> <span id="preview-komplikasi-masalah">-</span></p>
+          <p class="text-sm text-orange-700"><strong>Yang Terlibat:</strong> <span id="preview-komplikasi-terlibat">-</span></p>
+         </div>
+        </div><!-- Resolusi Box -->
+        <div class="bg-gradient-to-r from-sky-100 to-blue-100 rounded-2xl p-5 border-3 border-sky-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">✨</span>
+          <h4 class="font-bold text-sky-800 text-lg">Resolusi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3 space-y-2">
+          <p class="text-sm text-sky-700"><strong>Solusi:</strong> <span id="preview-resolusi-solusi">-</span></p>
+          <p class="text-sm text-sky-700"><strong>Pembantu:</strong> <span id="preview-resolusi-pembantu">-</span></p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="space-y-6">
+       <div class="bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl p-5 border-2 border-emerald-200"><label class="block text-emerald-700 font-bold mb-3 text-lg">🌅 Kalimat Orientasi (Awal Cerita)</label><textarea id="kalimat-orientasi" class="w-full p-4 border-2 border-emerald-200 rounded-xl text-base resize-none" rows="2" placeholder="Tulis kalimat orientasimu di sini..."></textarea>
+       </div>
+       <div class="bg-gradient-to-r from-orange-50 to-amber-50 rounded-2xl p-5 border-2 border-orange-200"><label class="block text-orange-700 font-bold mb-3 text-lg">⚡ Kalimat Komplikasi (Masalah)</label><textarea id="kalimat-komplikasi" class="w-full p-4 border-2 border-orange-200 rounded-xl text-base resize-none" rows="2" placeholder="Tulis kalimat komplikasimu di sini..."></textarea>
+       </div>
+       <div class="bg-gradient-to-r from-sky-50 to-blue-50 rounded-2xl p-5 border-2 border-sky-200"><label class="block text-sky-700 font-bold mb-3 text-lg">✨ Kalimat Resolusi (Penyelesaian)</label><textarea id="kalimat-resolusi" class="w-full p-4 border-2 border-sky-200 rounded-xl text-base resize-none" rows="2" placeholder="Tulis kalimat resolusimu di sini..."></textarea>
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(1)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="goToPage(3)" class="bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-500 hover:to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 3: Mengembangkan Kalimat -->
+    <div id="page-3" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-orange-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-orange-400 to-amber-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        2
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-orange-700">🌟 Tahap 2: Mengembangkan Kalimat</h2>
+        <p class="text-orange-600">Buat kalimatmu lebih detail dan hidup!</p>
+       </div>
+      </div>
+      <div class="bg-orange-50 rounded-2xl p-4 mb-6 border-2 border-orange-200">
+       <div class="flex items-start gap-3"><span class="text-3xl">💡</span>
+        <p class="text-orange-800 font-semibold">Kembangkan kalimatmu agar lebih detail dan hidup dengan menjawab pertanyaan pemandu ini!</p>
+       </div>
+      </div><!-- Mind Map Preview from Page 2 --> <!-- Mind Map Preview from Page 2 - Box Layout -->
+      <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 border-2 border-purple-200 mb-8">
+       <h3 class="text-lg font-bold text-purple-700 mb-6">📦 Kalimat yang Kamu Buat:</h3>
+       <div class="space-y-4"><!-- Orientasi Kalimat Box -->
+        <div class="bg-gradient-to-r from-emerald-100 to-teal-100 rounded-2xl p-5 border-3 border-emerald-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🌅</span>
+          <h4 class="font-bold text-emerald-800 text-lg">Kalimat Orientasi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3">
+          <p class="text-sm text-emerald-700 leading-relaxed" id="preview-page3-orientasi">-</p>
+         </div>
+        </div><!-- Komplikasi Kalimat Box -->
+        <div class="bg-gradient-to-r from-orange-100 to-amber-100 rounded-2xl p-5 border-3 border-orange-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">⚡</span>
+          <h4 class="font-bold text-orange-800 text-lg">Kalimat Komplikasi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3">
+          <p class="text-sm text-orange-700 leading-relaxed" id="preview-page3-komplikasi">-</p>
+         </div>
+        </div><!-- Resolusi Kalimat Box -->
+        <div class="bg-gradient-to-r from-sky-100 to-blue-100 rounded-2xl p-5 border-3 border-sky-300 shadow-md">
+         <div class="flex items-center gap-3 mb-3"><span class="text-2xl">✨</span>
+          <h4 class="font-bold text-sky-800 text-lg">Kalimat Resolusi</h4>
+         </div>
+         <div class="bg-white rounded-lg p-3">
+          <p class="text-sm text-sky-700 leading-relaxed" id="preview-page3-resolusi">-</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4 mb-6">
+       <div class="bg-gradient-to-br from-pink-100 to-rose-100 rounded-2xl p-4 text-center border-2 border-pink-200">
+        <div class="text-4xl mb-2">
+         🌤️
+        </div>
+        <p class="font-bold text-pink-700">Bagaimana suasananya?</p>
+        <p class="text-sm text-pink-600">cerah, mendung, sejuk, panas</p>
+       </div>
+       <div class="bg-gradient-to-br from-purple-100 to-violet-100 rounded-2xl p-4 text-center border-2 border-purple-200">
+        <div class="text-4xl mb-2">
+         😊
+        </div>
+        <p class="font-bold text-purple-700">Bagaimana perasaan tokoh?</p>
+        <p class="text-sm text-purple-600">senang, takut, cemas, lega</p>
+       </div>
+       <div class="bg-gradient-to-br from-blue-100 to-indigo-100 rounded-2xl p-4 text-center border-2 border-blue-200">
+        <div class="text-4xl mb-2">
+         📝
+        </div>
+        <p class="font-bold text-blue-700">Apa yang terjadi selanjutnya?</p>
+        <p class="text-sm text-blue-600">Ceritakan urutannya</p>
+       </div>
+      </div>
+      <div class="space-y-6">
+       <div class="bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl p-5 border-2 border-emerald-200"><label class="block text-emerald-700 font-bold mb-3 text-lg">🌅 Pengembangan Orientasi</label> <textarea id="develop-orientasi" class="w-full p-4 border-2 border-emerald-200 rounded-xl text-base resize-none" rows="3" placeholder="Kembangkan kalimat orientasimu dengan menambahkan suasana dan perasaan tokoh..."></textarea>
+       </div>
+       <div class="bg-gradient-to-r from-orange-50 to-amber-50 rounded-2xl p-5 border-2 border-orange-200"><label class="block text-orange-700 font-bold mb-3 text-lg">⚡ Pengembangan Komplikasi</label> <textarea id="develop-komplikasi" class="w-full p-4 border-2 border-orange-200 rounded-xl text-base resize-none" rows="3" placeholder="Kembangkan kalimat komplikasimu dengan menambahkan ketegangan dan perasaan tokoh..."></textarea>
+       </div>
+       <div class="bg-gradient-to-r from-sky-50 to-blue-50 rounded-2xl p-5 border-2 border-sky-200"><label class="block text-sky-700 font-bold mb-3 text-lg">✨ Pengembangan Resolusi</label> <textarea id="develop-resolusi" class="w-full p-4 border-2 border-sky-200 rounded-xl text-base resize-none" rows="3" placeholder="Kembangkan kalimat resolusimu dengan menambahkan cara penyelesaian dan perasaan tokoh..."></textarea>
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(2)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="goToPage(4)" class="bg-gradient-to-r from-orange-400 to-amber-400 hover:from-orange-500 hover:to-amber-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 4: Paragraf Orientasi -->
+    <div id="page-4" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-emerald-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-emerald-400 to-green-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        3
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-emerald-700">🌅 Tahap 3: Menyusun Paragraf Orientasi</h2>
+        <p class="text-emerald-600">Ceritakan awal ceritamu dengan menarik!</p>
+       </div>
+      </div>
+      <div class="bg-emerald-50 rounded-2xl p-5 mb-6 border-2 border-emerald-200">
+       <h3 class="font-bold text-emerald-700 mb-3 text-lg">📋 Panduan Menulis Orientasi:</h3>
+       <ul class="space-y-2 text-emerald-700">
+        <li class="flex items-center gap-2"><span class="text-xl">1️⃣</span> Mulai dengan waktu atau suasana</li>
+        <li class="flex items-center gap-2"><span class="text-xl">2️⃣</span> Tambahkan tokoh dan kegiatan</li>
+        <li class="flex items-center gap-2"><span class="text-xl">3️⃣</span> Tambahkan perasaan tokoh</li>
+       </ul>
+      </div>
+      <div class="bg-gradient-to-r from-teal-50 to-cyan-50 rounded-2xl p-5 mb-6 border-2 border-teal-200">
+       <h3 class="font-bold text-teal-700 mb-3">🔤 Kata Bantu untuk Memulai:</h3>
+       <div class="flex flex-wrap gap-2"><span onclick="insertText('paragraf-orientasi', 'Pada suatu hari, ')" class="helper-word bg-teal-200 text-teal-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-teal-300">"Pada suatu hari..."</span> <span onclick="insertText('paragraf-orientasi', 'Ketika itu, ')" class="helper-word bg-teal-200 text-teal-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-teal-300">"Ketika itu..."</span> <span onclick="insertText('paragraf-orientasi', 'Saat itu, ')" class="helper-word bg-teal-200 text-teal-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-teal-300">"Saat itu..."</span> <span onclick="insertText('paragraf-orientasi', 'Di pagi hari yang cerah, ')" class="helper-word bg-teal-200 text-teal-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-teal-300">"Di pagi hari yang cerah..."</span>
+       </div>
+      </div>
+      <div class="bg-gradient-to-r from-emerald-50 to-green-50 rounded-2xl p-5 border-2 border-emerald-200"><label class="block text-emerald-700 font-bold mb-3 text-lg">📝 Tulis Paragraf Orientasimu:</label> <textarea id="paragraf-orientasi" class="w-full p-4 border-2 border-emerald-200 rounded-xl text-base resize-none" rows="6" placeholder="Tulis paragraf orientasimu di sini. Mulai dengan waktu atau suasana, kemudian perkenalkan tokoh dan kegiatan mereka..."></textarea>
+       <div class="mt-2 text-right text-sm text-emerald-600"><span id="orientasi-count">0</span> karakter
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(3)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="goToPage(5)" class="bg-gradient-to-r from-emerald-400 to-green-400 hover:from-emerald-500 hover:to-green-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 5: Paragraf Komplikasi -->
+    <div id="page-5" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-orange-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-orange-400 to-red-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        4
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-orange-700">⚡ Tahap 4: Paragraf Komplikasi</h2>
+        <p class="text-orange-600">Ceritakan masalah yang terjadi dengan seru!</p>
+       </div>
+      </div>
+      <div class="bg-orange-50 rounded-2xl p-5 mb-6 border-2 border-orange-200">
+       <h3 class="font-bold text-orange-700 mb-3 text-lg">📋 Yang Harus Ada di Komplikasi:</h3>
+       <ul class="space-y-2 text-orange-700">
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Kejadian yang menegangkan</li>
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Perasaan tokoh saat menghadapi masalah</li>
+       </ul>
+      </div>
+      <div class="bg-gradient-to-r from-red-50 to-orange-50 rounded-2xl p-5 mb-6 border-2 border-red-200">
+       <h3 class="font-bold text-red-700 mb-3">🔤 Kata Bantu untuk Masalah:</h3>
+       <div class="flex flex-wrap gap-2"><span onclick="insertText('paragraf-komplikasi', 'Tiba-tiba, ')" class="helper-word bg-red-200 text-red-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-red-300">"Tiba-tiba..."</span> <span onclick="insertText('paragraf-komplikasi', 'Namun, ')" class="helper-word bg-red-200 text-red-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-red-300">"Namun..."</span> <span onclick="insertText('paragraf-komplikasi', 'Sayangnya, ')" class="helper-word bg-red-200 text-red-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-red-300">"Sayangnya..."</span> <span onclick="insertText('paragraf-komplikasi', 'Tanpa disangka, ')" class="helper-word bg-red-200 text-red-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-red-300">"Tanpa disangka..."</span>
+       </div>
+      </div>
+      <div class="bg-gradient-to-r from-orange-50 to-amber-50 rounded-2xl p-5 border-2 border-orange-200"><label class="block text-orange-700 font-bold mb-3 text-lg">📝 Tulis Paragraf Komplikasimu:</label> <textarea id="paragraf-komplikasi" class="w-full p-4 border-2 border-orange-200 rounded-xl text-base resize-none" rows="6" placeholder="Tulis paragraf komplikasimu di sini. Ceritakan masalah yang terjadi dan perasaan tokoh saat menghadapinya..."></textarea>
+       <div class="mt-2 text-right text-sm text-orange-600"><span id="komplikasi-count">0</span> karakter
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(4)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="goToPage(6)" class="bg-gradient-to-r from-orange-400 to-red-400 hover:from-orange-500 hover:to-red-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 6: Paragraf Resolusi -->
+    <div id="page-6" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-sky-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-sky-400 to-blue-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        5
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-sky-700">✨ Tahap 5: Paragraf Resolusi</h2>
+        <p class="text-sky-600">Ceritakan bagaimana masalah diselesaikan!</p>
+       </div>
+      </div>
+      <div class="bg-sky-50 rounded-2xl p-5 mb-6 border-2 border-sky-200">
+       <h3 class="font-bold text-sky-700 mb-3 text-lg">📋 Yang Harus Ada di Resolusi:</h3>
+       <ul class="space-y-2 text-sky-700">
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Cara penyelesaian masalah</li>
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Perubahan perasaan tokoh</li>
+       </ul>
+      </div>
+      <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-5 mb-6 border-2 border-blue-200">
+       <h3 class="font-bold text-blue-700 mb-3">🔤 Kata Bantu untuk Penyelesaian:</h3>
+       <div class="flex flex-wrap gap-2"><span onclick="insertText('paragraf-resolusi', 'Kemudian, ')" class="helper-word bg-blue-200 text-blue-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-blue-300">"Kemudian..."</span> <span onclick="insertText('paragraf-resolusi', 'Setelah itu, ')" class="helper-word bg-blue-200 text-blue-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-blue-300">"Setelah itu..."</span> <span onclick="insertText('paragraf-resolusi', 'Akhirnya, ')" class="helper-word bg-blue-200 text-blue-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-blue-300">"Akhirnya..."</span> <span onclick="insertText('paragraf-resolusi', 'Dengan senang hati, ')" class="helper-word bg-blue-200 text-blue-800 px-4 py-2 rounded-full font-semibold cursor-pointer hover:bg-blue-300">"Dengan senang hati..."</span>
+       </div>
+      </div>
+      <div class="bg-gradient-to-r from-sky-50 to-blue-50 rounded-2xl p-5 border-2 border-sky-200"><label class="block text-sky-700 font-bold mb-3 text-lg">📝 Tulis Paragraf Resolusimu:</label> <textarea id="paragraf-resolusi" class="w-full p-4 border-2 border-sky-200 rounded-xl text-base resize-none" rows="6" placeholder="Tulis paragraf resolusimu di sini. Ceritakan bagaimana masalah diselesaikan dan bagaimana perasaan tokoh berubah..."></textarea>
+       <div class="mt-2 text-right text-sm text-sky-600"><span id="resolusi-count">0</span> karakter
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(5)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="goToPage(7)" class="bg-gradient-to-r from-sky-400 to-blue-400 hover:from-sky-500 hover:to-blue-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> Lanjut ➡️ </button>
+      </div>
+     </div>
+    </div><!-- Page 7: Teks Narasi Utuh -->
+    <div id="page-7" class="page fade-in">
+     <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 border-4 border-purple-200">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="w-14 h-14 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+        6
+       </div>
+       <div>
+        <h2 class="text-2xl font-bold text-purple-700">📖 Tahap 6: Teks Narasi Utuh</h2>
+        <p class="text-purple-600">Gabungkan semua paragraf menjadi cerita lengkap!</p>
+       </div>
+      </div>
+      <div class="bg-purple-50 rounded-2xl p-5 mb-6 border-2 border-purple-200">
+       <h3 class="font-bold text-purple-700 mb-3 text-lg">📋 Checklist Cerita Lengkap:</h3>
+       <ul class="space-y-2 text-purple-700">
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Kata sifat (indah, besar, kecil, baik)</li>
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Kata penghubung waktu (lalu, kemudian, setelah itu)</li>
+        <li class="flex items-center gap-2"><span class="text-xl">✔️</span> Tanda baca yang benar (. , ! ?)</li>
+       </ul>
+      </div>
+      <div class="grid md:grid-cols-3 gap-3 mb-6">
+       <div class="bg-emerald-100 rounded-xl p-3 text-center border-2 border-emerald-300">
+        <div class="text-2xl mb-1">
+         🌅
+        </div>
+        <p class="text-sm font-semibold text-emerald-700">Paragraf Orientasi</p>
+       </div>
+       <div class="bg-orange-100 rounded-xl p-3 text-center border-2 border-orange-300">
+        <div class="text-2xl mb-1">
+         ⚡
+        </div>
+        <p class="text-sm font-semibold text-orange-700">Paragraf Komplikasi</p>
+       </div>
+       <div class="bg-sky-100 rounded-xl p-3 text-center border-2 border-sky-300">
+        <div class="text-2xl mb-1">
+         ✨
+        </div>
+        <p class="text-sm font-semibold text-sky-700">Paragraf Resolusi</p>
+       </div>
+      </div><button onclick="combineStory()" class="w-full bg-gradient-to-r from-violet-400 to-purple-400 hover:from-violet-500 hover:to-purple-500 text-white px-6 py-3 rounded-xl font-bold mb-4 shadow-lg transform hover:scale-\[1.02] transition-all"> 🔄 Gabungkan Paragraf Otomatis </button>
+      <div class="bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl p-5 border-2 border-purple-200"><label class="block text-purple-700 font-bold mb-3 text-lg">📝 Teks Narasi Utuhmu:</label> <textarea id="narasi-utuh" class="w-full p-4 border-2 border-purple-200 rounded-xl text-base resize-none" rows="10" placeholder="Gabungkan dan sempurnakan ceritamu di sini. Pastikan menggunakan kata sifat, kata penghubung waktu, dan tanda baca yang benar..."></textarea>
+       <div class="mt-2 text-right text-sm text-purple-600"><span id="narasi-count">0</span> karakter
+       </div>
+      </div>
+      <div class="flex justify-between mt-8"><button onclick="goToPage(6)" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold shadow-md transform hover:scale-105 transition-all flex items-center gap-2"> ⬅️ Kembali </button> <button onclick="checkAndShowScore()" class="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg transform hover:scale-105 transition-all flex items-center gap-2"> ✅ Periksa &amp; Lihat Nilai </button>
+      </div>
+     </div><!-- Result Modal -->
+     <div id="result-modal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+      <div class="bg-white rounded-3xl shadow-2xl p-8 max-w-lg w-full text-center bounce-in">
+       <div class="text-6xl mb-4" id="result-emoji">
+        🎉
+       </div>
+       <h3 class="text-3xl font-bold text-purple-700 mb-4" id="result-title">Hebat!</h3>
+       <div class="bg-gradient-to-r from-purple-100 to-pink-100 rounded-2xl p-6 mb-6">
+        <p class="text-lg text-purple-700 mb-2">Nilai Ceritamu:</p>
+        <div class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500" id="result-score">
+         85
+        </div>
+       </div>
+       <div id="result-feedback" class="text-left bg-gray-50 rounded-xl p-4 mb-6">
+        <h4 class="font-bold text-gray-700 mb-2">📝 Masukan:</h4>
+        <ul class="space-y-1 text-gray-600 text-sm" id="feedback-list"></ul>
+       </div>
+       <div class="flex gap-3 justify-center"><button onclick="closeModal()" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-3 rounded-full font-bold transition-all"> Tutup </button> <button onclick="goToPage(1); closeModal()" class="bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-500 hover:to-teal-500 text-white px-6 py-3 rounded-full font-bold transition-all"> 🔄 Mulai Lagi </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </main><!-- Footer -->
+   <footer class="bg-gradient-to-r from-sky-100 to-emerald-100 py-4 px-6 mt-8 border-t border-sky-200">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
+     <div class="flex items-center gap-2"><span class="text-2xl">📚</span> <span class="text-sky-700 font-semibold">Petualangan Menulis Narasi</span>
+     </div>
+     <div class="flex items-center gap-4"><span class="text-3xl">👧</span> <span class="text-3xl">📖</span> <span class="text-3xl">✏️</span> <span class="text-3xl">👦</span>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      main_title: 'Petualangan Menulis Narasi',
+      story_title: 'Adik yang Tersesat di Kebun',
+      background_color: '#e0f2fe',
+      primary_color: '#38bdf8',
+      text_color: '#1e3a5f',
+      accent_color: '#fb923c',
+      surface_color: '#ffffff',
+      font_family: 'Nunito',
+      font_size: 16
+    };
+
+    let currentPage = 1;
+
+    // Initialize Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+          const mainTitle = document.getElementById('main-title');
+          const storyTitle = document.getElementById('story-title-display');
+ 
+          if (mainTitle) mainTitle.textContent = config.main_title || defaultConfig.main_title;
+          if (storyTitle) storyTitle.textContent = config.story_title || defaultConfig.story_title;
+
+          const fontFamily = config.font_family || defaultConfig.font_family;
+          document.body.style.fontFamily = `${fontFamily}, sans-serif`;
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+            },
+            {
+              get: () => config.primary_color || defaultConfig.primary_color,
+              set: (value) => { config.primary_color = value; window.elementSdk.setConfig({ primary_color: value }); }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (value) => { config.accent_color = value; window.elementSdk.setConfig({ accent_color: value }); }
+            },
+            {
+              get: () => config.surface_color || defaultConfig.surface_color,
+              set: (value) => { config.surface_color = value; window.elementSdk.setConfig({ surface_color: value }); }
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => { config.font_family = value; window.elementSdk.setConfig({ font_family: value }); }
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => { config.font_size = value; window.elementSdk.setConfig({ font_size: value }); }
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['main_title', config.main_title || defaultConfig.main_title],
+          ['story_title', config.story_title || defaultConfig.story_title]
+        ])
+      });
+    }
+
+    function goToPage(pageNum) {
+      // Hide all pages
+      document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+      });
+ 
+      // Show target page
+      const targetPage = document.getElementById(`page-${pageNum}`);
+      if (targetPage) {
+        targetPage.classList.add('active');
+        currentPage = pageNum;
+ 
+        // Update progress
+        updateProgress(pageNum);
+ 
+        // Update previews
+        if (pageNum === 2) {
+          updatePage2Preview();
+        } else if (pageNum === 3) {
+          updatePage3Preview();
+        }
+ 
+        // Scroll to top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function updatePage2Preview() {
+      const tokoh = document.getElementById('orientasi-tokoh').value || '-';
+      const tempat = document.getElementById('orientasi-tempat').value || '-';
+      const waktu = document.getElementById('orientasi-waktu').value || '-';
+      const masalah = document.getElementById('komplikasi-masalah').value || '-';
+      const terlibat = document.getElementById('komplikasi-terlibat').value || '-';
+      const solusi = document.getElementById('resolusi-solusi').value || '-';
+      const pembantu = document.getElementById('resolusi-pembantu').value || '-';
+
+      const previewOrientasiTokoh = document.getElementById('preview-orientasi-tokoh');
+      const previewOrientasiTempat = document.getElementById('preview-orientasi-tempat');
+      const previewOrientasiWaktu = document.getElementById('preview-orientasi-waktu');
+      const previewKomplikasi = document.getElementById('preview-komplikasi-masalah');
+      const previewTerlibat = document.getElementById('preview-komplikasi-terlibat');
+      const previewResolusi = document.getElementById('preview-resolusi-solusi');
+      const previewPembantu = document.getElementById('preview-resolusi-pembantu');
+
+      if (previewOrientasiTokoh) previewOrientasiTokoh.textContent = tokoh;
+      if (previewOrientasiTempat) previewOrientasiTempat.textContent = tempat;
+      if (previewOrientasiWaktu) previewOrientasiWaktu.textContent = waktu;
+      if (previewKomplikasi) previewKomplikasi.textContent = masalah;
+      if (previewTerlibat) previewTerlibat.textContent = terlibat;
+      if (previewResolusi) previewResolusi.textContent = solusi;
+      if (previewPembantu) previewPembantu.textContent = pembantu;
+    }
+
+    function updatePage3Preview() {
+      const kalimatOrientasi = document.getElementById('kalimat-orientasi').value || '-';
+      const kalimatKomplikasi = document.getElementById('kalimat-komplikasi').value || '-';
+      const kalimatResolusi = document.getElementById('kalimat-resolusi').value || '-';
+
+      const previewPage3Orientasi = document.getElementById('preview-page3-orientasi');
+      const previewPage3Komplikasi = document.getElementById('preview-page3-komplikasi');
+      const previewPage3Resolusi = document.getElementById('preview-page3-resolusi');
+
+      if (previewPage3Orientasi) previewPage3Orientasi.textContent = kalimatOrientasi;
+      if (previewPage3Komplikasi) previewPage3Komplikasi.textContent = kalimatKomplikasi;
+      if (previewPage3Resolusi) previewPage3Resolusi.textContent = kalimatResolusi;
+    }
+
+    function updateProgress(pageNum) {
+      const progressBar = document.getElementById('progress-bar');
+      const progressText = document.getElementById('progress-text');
+      const percentage = (pageNum / 7) * 100;
+ 
+      progressBar.style.width = `${percentage}%`;
+      progressText.textContent = `Halaman ${pageNum} dari 7`;
+    }
+
+    function showMindMap() {
+      const mindMapVisual = document.getElementById('mind-map-visual');
+      const mapOrientasi = document.getElementById('map-orientasi');
+      const mapKomplikasi = document.getElementById('map-komplikasi');
+      const mapResolusi = document.getElementById('map-resolusi');
+
+      // Get values
+      const tokoh = document.getElementById('orientasi-tokoh').value || '-';
+      const tempat = document.getElementById('orientasi-tempat').value || '-';
+      const waktu = document.getElementById('orientasi-waktu').value || '-';
+      const masalah = document.getElementById('komplikasi-masalah').value || '-';
+      const terlibat = document.getElementById('komplikasi-terlibat').value || '-';
+      const solusi = document.getElementById('resolusi-solusi').value || '-';
+      const pembantu = document.getElementById('resolusi-pembantu').value || '-';
+
+      mapOrientasi.innerHTML = `
+        <p><strong>Tokoh:</strong> ${tokoh}</p>
+        <p><strong>Tempat:</strong> ${tempat}</p>
+        <p><strong>Waktu:</strong> ${waktu}</p>
+      `;
+
+      mapKomplikasi.innerHTML = `
+        <p><strong>Masalah:</strong> ${masalah}</p>
+        <p><strong>Yang terlibat:</strong> ${terlibat}</p>
+      `;
+
+      mapResolusi.innerHTML = `
+        <p><strong>Solusi:</strong> ${solusi}</p>
+        <p><strong>Pembantu:</strong> ${pembantu}</p>
+      `;
+
+      mindMapVisual.classList.remove('hidden');
+    }
+
+    function insertText(textareaId, text) {
+      const textarea = document.getElementById(textareaId);
+      const cursorPos = textarea.selectionStart;
+      const textBefore = textarea.value.substring(0, cursorPos);
+      const textAfter = textarea.value.substring(cursorPos);
+ 
+      textarea.value = textBefore + text + textAfter;
+      textarea.focus();
+      textarea.selectionStart = textarea.selectionEnd = cursorPos + text.length;
+ 
+      // Update character count
+      updateCharCount(textareaId);
+    }
+
+    function updateCharCount(textareaId) {
+      const textarea = document.getElementById(textareaId);
+      const countId = textareaId.replace('paragraf-', '') + '-count';
+      const countEl = document.getElementById(countId);
+      if (countEl) {
+        countEl.textContent = textarea.value.length;
+      }
+    }
+
+    function combineStory() {
+      const orientasi = document.getElementById('paragraf-orientasi').value;
+      const komplikasi = document.getElementById('paragraf-komplikasi').value;
+      const resolusi = document.getElementById('paragraf-resolusi').value;
+ 
+      let combined = '';
+      if (orientasi) combined += orientasi.trim() + '\n\n';
+      if (komplikasi) combined += komplikasi.trim() + '\n\n';
+      if (resolusi) combined += resolusi.trim();
+ 
+      document.getElementById('narasi-utuh').value = combined.trim();
+      updateCharCount('narasi-utuh');
+    }
+
+    function checkAndShowScore() {
+      const narasi = document.getElementById('narasi-utuh').value;
+      let score = 0;
+      const feedback = [];
+
+      // Check length
+      if (narasi.length > 200) {
+        score += 25;
+        feedback.push({ text: '✅ Cerita cukup panjang dan detail', good: true });
+      } else if (narasi.length > 100) {
+        score += 15;
+        feedback.push({ text: '⚠️ Cerita bisa lebih panjang lagi', good: false });
+      } else {
+        score += 5;
+        feedback.push({ text: '⚠️ Cerita masih terlalu pendek', good: false });
+      }
+
+      // Check for time connectors
+      const timeWords = ['kemudian', 'setelah itu', 'akhirnya', 'lalu', 'tiba-tiba', 'pada suatu', 'ketika', 'saat itu'];
+      const hasTimeWords = timeWords.some(word => narasi.toLowerCase().includes(word));
+      if (hasTimeWords) {
+        score += 20;
+        feedback.push({ text: '✅ Menggunakan kata penghubung waktu', good: true });
+      } else {
+        feedback.push({ text: '⚠️ Tambahkan kata penghubung waktu (kemudian, lalu, akhirnya)', good: false });
+      }
+
+      // Check for adjectives
+      const adjectives = ['indah', 'besar', 'kecil', 'cerah', 'lebat', 'luas', 'baik', 'senang', 'sedih', 'takut', 'lega', 'panik', 'terkejut'];
+      const hasAdjectives = adjectives.some(adj => narasi.toLowerCase().includes(adj));
+      if (hasAdjectives) {
+        score += 20;
+        feedback.push({ text: '✅ Menggunakan kata sifat', good: true });
+      } else {
+        feedback.push({ text: '⚠️ Tambahkan kata sifat untuk mendeskripsikan', good: false });
+      }
+
+      // Check punctuation
+      const hasPunctuation = /[.!?]/.test(narasi);
+      if (hasPunctuation) {
+        score += 15;
+        feedback.push({ text: '✅ Menggunakan tanda baca', good: true });
+      } else {
+        feedback.push({ text: '⚠️ Jangan lupa tanda baca (. ! ?)', good: false });
+      }
+
+      // Check for structure (paragraphs)
+      const paragraphs = narasi.split('\n\n').filter(p => p.trim().length > 0);
+      if (paragraphs.length >= 3) {
+        score += 20;
+        feedback.push({ text: '✅ Struktur cerita lengkap (orientasi, komplikasi, resolusi)', good: true });
+      } else if (paragraphs.length >= 2) {
+        score += 10;
+        feedback.push({ text: '⚠️ Pastikan ada 3 bagian cerita yang terpisah', good: false });
+      } else {
+        feedback.push({ text: '⚠️ Pisahkan bagian orientasi, komplikasi, dan resolusi', good: false });
+      }
+
+      // Display result
+      const modal = document.getElementById('result-modal');
+      const emoji = document.getElementById('result-emoji');
+      const title = document.getElementById('result-title');
+      const scoreEl = document.getElementById('result-score');
+      const feedbackList = document.getElementById('feedback-list');
+
+      scoreEl.textContent = score;
+
+      if (score >= 80) {
+        emoji.textContent = '🎉';
+        title.textContent = 'Luar Biasa!';
+      } else if (score >= 60) {
+        emoji.textContent = '👏';
+        title.textContent = 'Bagus Sekali!';
+      } else if (score >= 40) {
+        emoji.textContent = '💪';
+        title.textContent = 'Terus Berlatih!';
+      } else {
+        emoji.textContent = '📝';
+        title.textContent = 'Ayo Coba Lagi!';
+      }
+
+      feedbackList.innerHTML = feedback.map(f =>
+        `<li class="${f.good ? 'text-emerald-600' : 'text-orange-600'}">${f.text}</li>`
+      ).join('');
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('result-modal').classList.add('hidden');
+    }
+
+    // Add character count listeners
+    document.addEventListener('DOMContentLoaded', function() {
+      const textareas = ['paragraf-orientasi', 'paragraf-komplikasi', 'paragraf-resolusi', 'narasi-utuh'];
+      textareas.forEach(id => {
+        const textarea = document.getElementById(id);
+        if (textarea) {
+          textarea.addEventListener('input', () => updateCharCount(id));
+        }
+      });
+    });
+
+    // Close modal on outside click
+    document.getElementById('result-modal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        closeModal();
+      }
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9eb2360b1046df78',t:'MTc3NTk5NjcwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
